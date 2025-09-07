@@ -1,7 +1,7 @@
 # Hi there! 👋 I'm Srinivasarao Thota
 
 ## 🚀 About Me
-I'm a passionate **Cloud/DevOps Engineer** currently working at **@qualcomm** and **@kodekloudhub**, specializing in building robust, scalable cloud infrastructure and implementing DevOps best practices. Based in Hyderabad, India, I'm dedicated to automating and optimizing development workflows.
+I'm a passionate **Cloud/DevOps Engineer** currently working at **@qualcomm**, specializing in building robust, scalable cloud infrastructure and implementing DevOps best practices. Based in Hyderabad, India, I'm dedicated to automating and optimizing development workflows.
 
 ## 💼 Professional Skills & Certifications
 
@@ -14,13 +14,12 @@ I'm a passionate **Cloud/DevOps Engineer** currently working at **@qualcomm** an
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 
 ### 📚 Additional Technologies
-- **Cloud Platforms**: AWS, Azure
+- **Cloud Platforms**: AWS, GCP
 - **IaC Tools**: Terraform, CloudFormation
 - **Container Orchestration**: Kubernetes, Docker Swarm
 - **CI/CD**: GitHub Actions, Jenkins
 - **Monitoring**: Prometheus, Grafana
 - **Programming**: Python, Go, JavaScript, HCL
-- **Configuration Management**: Ansible
 - **Version Control**: Git, GitHub
 
 ## 🏆 Featured Projects
