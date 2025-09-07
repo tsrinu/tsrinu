@@ -1,7 +1,7 @@
 # Hi there! 👋 I'm Srinivasarao Thota
 
 ## 🚀 About Me
-I'm a passionate **Cloud/DevOps Engineer** currently working at **@qualcomm**, specializing in building robust, scalable cloud infrastructure and implementing DevOps best practices. Based in Hyderabad, India, I'm dedicated to automating and optimizing development workflows.
+I'm a passionate **Cloud/DevOps Engineer** currently working at **@Qualcomm**, specializing in building robust, scalable cloud infrastructure and implementing DevOps best practices. Based in Hyderabad, India, I'm dedicated to automating and optimizing development workflows.
 
 ## 💼 Professional Skills & Certifications
 
